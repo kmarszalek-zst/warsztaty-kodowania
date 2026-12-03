@@ -1,9 +1,11 @@
-import Image from "next/image";
 import { FiArrowRight, FiUserPlus } from "react-icons/fi";
 import ChallengeInstructions from "../components/general/ChallengeInstructions";
+import ChallengeThreePlaceholder from "../components/general/ChallengeThreePlaceholder";
+import ChallengeTwoInstructions from "../components/general/ChallengeTwoInstructions";
 import GitAccountSetup from "../components/general/GitAccountSetup";
 import HomeHeader from "../components/general/HomeHeader";
 import HomeIntro from "../components/general/HomeIntro";
+import ProfileCard from "../components/general/ProfileCard";
 import WorkshopSteps from "../components/general/WorkshopSteps";
 
 export default function Home() {
@@ -30,29 +32,20 @@ export default function Home() {
         </div>
 
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          <a
+          <ProfileCard
             href="/nauczyciel"
-            className="group flex items-center gap-4 rounded-3xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
-          >
-            <Image
-              src="https://avatars.githubusercontent.com/u/57961329?v=4"
-              alt=""
-              width={56}
-              height={56}
-              className="h-14 w-14 rounded-2xl object-cover"
-            />
-            <span className="min-w-0">
-              <span className="block font-bold">Klaudiusz Marszałek</span>
-              <span className="mt-1 block text-sm text-slate-600">
-                Nauczyciel
-              </span>
-            </span>
-            <FiArrowRight
-              aria-hidden="true"
-              className="ml-auto transition group-hover:translate-x-1"
-            />
-          </a>
+            name="Klaudiusz Marszałek"
+            description="Nauczyciel"
+            image="https://avatars.githubusercontent.com/u/57961329?v=4"
+            variant="teacher"
+          />
+        </div>
+        
+        <h3 className="mt-10 text-xl font-black tracking-tight">Klasa 1 TC</h3>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {/* Uczniowie 1 TC: skopiuj kartę i uzupełnij własne dane oraz adres strony. */}
 
+<<<<<<< HEAD
           {/* Uczniowie: skopiuj kartę i uzupełnij własne dane oraz adres strony. */}
           <a
             href="/1Tc-Szymon-Dziadosz"
@@ -74,11 +67,51 @@ export default function Home() {
               className="ml-auto shrink-0 transition group-hover:translate-x-1"
             />
           </a>
+=======
+          <ProfileCard
+            href="/1tc-wiktor-brzezowski"
+            name="Wiktor Brzeżowski"
+            description="Klasa: 1 TC"
+            image="https://avatars.githubusercontent.com/u/340120448?v=4"
+          />
+           <ProfileCard
+            href="/1tc-alan-lacki"
+            name="Alan Łącki"
+            description="Klasa: 1 TC"
+            image="https://avatars.githubusercontent.com/u/78901316?v=4"
+          />
+          <ProfileCard
+            href="/1tc-antoni-tobiasz"
+            name="Antoni Tobiasz"
+            description="Klasa: 1 TC"
+            image="https://avatars.githubusercontent.com/u/340120866?v=4&size=64"
+          />
+          {/* Dodaj kolejne karty uczniów 1 TC powyżej. */}
+        </div>
+
+        <h3 className="mt-10 text-xl font-black tracking-tight">Klasa 2 TE</h3>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {/* Uczniowie 2 TE: skopiuj kartę i uzupełnij własne dane oraz adres strony. */}
+          <ProfileCard
+            href="/2te-kacper-stasiowski"
+            name="Kacper Stasiowski"
+            description="Klasa: 2 TE"
+              image="https://avatars.githubusercontent.com/u/343085314?v=4"
+          />
+          <ProfileCard
+            href="/2te-radek-wnek"
+            name="Radek Wnęk"
+            description="Klasa: 2 TE"
+            image="https://avatars.githubusercontent.com/u/356226833?v=4&size=64"
+          />
+>>>>>>> origin/main
           {/* Dodaj kolejne karty uczniów powyżej. */}
         </div>
       </section>
 
       <ChallengeInstructions />
+      <ChallengeTwoInstructions />
+      <ChallengeThreePlaceholder />
       <GitAccountSetup />
 
       <footer className="pb-8 text-center text-sm text-slate-500">
