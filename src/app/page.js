@@ -63,7 +63,7 @@ export default function Home() {
             href="/1tc-andriej-kuzmenka"
             name="Andriej Kuzmenka"
             description="1TC"
-            image="https://avatars.githubusercontent.com/u/343521935?s=400&u=01b0f174284a37e3d9fc966581f6646778d02c6b&v=4"
+            image="https://avatars.githubusercontent.com/u/343521935?s=400&u=6e0f5f1f525f8de69898eb8659ff4fc62fda60ee&v=4"
             variant="1TC"
           />
           <ProfileCard
