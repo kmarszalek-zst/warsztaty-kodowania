@@ -1,10 +1,12 @@
-import Image from "next/image";
-import { FiArrowRight, FiUserPlus } from "react-icons/fi";
 import ChallengeInstructions from "../components/general/ChallengeInstructions";
+import ChallengeThreePlaceholder from "../components/general/ChallengeThreePlaceholder";
+import ChallengeTwoInstructions from "../components/general/ChallengeTwoInstructions";
 import GitAccountSetup from "../components/general/GitAccountSetup";
 import HomeHeader from "../components/general/HomeHeader";
 import HomeIntro from "../components/general/HomeIntro";
+import ProfileCard from "../components/general/ProfileCard";
 import WorkshopSteps from "../components/general/WorkshopSteps";
+
 
 export default function Home() {
   return (
@@ -30,59 +32,94 @@ export default function Home() {
         </div>
 
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          <a
+          <ProfileCard
             href="/nauczyciel"
-            className="group flex items-center gap-4 rounded-3xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
-          >
-            <Image
-              src="https://avatars.githubusercontent.com/u/57961329?v=4"
-              alt=""
-              width={56}
-              height={56}
-              className="h-14 w-14 rounded-2xl object-cover"
-            />
-            <span className="min-w-0">
-              <span className="block font-bold">Klaudiusz Marszałek</span>
-              <span className="mt-1 block text-sm text-slate-600">
-                Nauczyciel
-              </span>
-            </span>
-            <FiArrowRight
-              aria-hidden="true"
-              className="ml-auto transition group-hover:translate-x-1"
-            />
-          </a>
+            name="Klaudiusz Marszałek"
+            description="Nauczyciel"
+            image="https://avatars.githubusercontent.com/u/57961329?v=4"
+            variant="teacher"
+          />
+        </div>
+          
+        <h3 className="mt-10 text-xl font-black tracking-tight">Klasa 1 TC</h3>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {/* Uczniowie 1 TC: skopiuj kartę i uzupełnij własne dane oraz adres strony. */}
+          
+          <ProfileCard
+            href="/1tc-wiktor-brzezowski"
+            name="Wiktor Brzeżowski"
+            description="Klasa: 1 TC"
+            image="https://avatars.githubusercontent.com/u/340120448?v=4"
+          />
+           <ProfileCard
+            href="/1tc-maciej-jarosz"
+            name="Maciej Jarosz"
+            description="Klasa: 1 TC"
+            image="https://avatars.githubusercontent.com/u/340122521?v=4"
+          />
+           <ProfileCard
+            href="/1tc-alan-lacki"
+            name="Alan Łącki"
+            description="Klasa: 1 TC"
+            image="https://avatars.githubusercontent.com/u/78901316?v=4"
+          />
+          <ProfileCard
+            href="/1tc-andriej-kuzmenka"
+            name="Andriej Kuzmenka"
+            description="1TC"
+            image="https://avatars.githubusercontent.com/u/343521935?s=400&u=01b0f174284a37e3d9fc966581f6646778d02c6b&v=4"
+            variant="1TC"
+          />
+          <ProfileCard
+            href="/1tc-filip-pisz"
+            name="Filip Pisz"
+            description="Klasa: 1 TC"
+            image="https://avatars.githubusercontent.com/u/340131343?s=400&u=0626f0cd5dac334c18bd72ed011972b8ce3cff9a&v=4"
+            variant="Student"
+          />
+          <ProfileCard
+            href="/1tc-tobiasz-ryznar"
+            name="Tobiasz Ryznar"
+            description="Klasa: 1 TC"
+            image="https://avatars.githubusercontent.com/u/340120984?s=400&u=39c8ec70ddbf3576ab6  828ad842ae2c0f20db1c0&v=4"
+          />
+          <ProfileCard
+            href="/1tc-antoni-tobiasz"
+            name="Antoni Tobiasz"
+            description="Klasa: 1 TC"
+            image="https://avatars.githubusercontent.com/u/340120866?v=4&size=64"
+          />
+          {/* Dodaj kolejne karty uczniów 1 TC powyżej. */}
+        </div>
 
-          {/* Uczniowie: skopiuj kartę i uzupełnij własne dane oraz adres strony. */}
-          <a
+        <h3 className="mt-10 text-xl font-black tracking-tight">Klasa 2 TE</h3>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {/* Uczniowie 2 TE: skopiuj kartę i uzupełnij własne dane oraz adres strony. */}
+          <ProfileCard
+            href="/2te-kacper-stasiowski"
+            name="Kacper Stasiowski"
+            description="Klasa: 2 TE"
+              image="https://avatars.githubusercontent.com/u/343085314?v=4"
+          />
+          <ProfileCard
+            href="/2te-radek-wnek"
+            name="Radek Wnęk"
+            description="Klasa: 2 TE"
+            image="https://avatars.githubusercontent.com/u/356226833?v=4&size=64"
+          />
+          <ProfileCard
             href="/2te-hubert-zajac"
-            className="group flex items-center gap-4 rounded-3xl border border-violet-300 bg-violet-50 p-5 shadow-sm transition hover:-translate-y-1 hover:border-violet-500 hover:bg-violet-100"
-          >
-            <img
-              src="https://github.com/zajachubertte.png"
-              alt=""
-              width={56}
-              height={56}
-              className="h-14 w-14 rounded-2xl object-cover"
-            />
-            <span className="min-w-0">
-              <span className="block truncate font-bold">
-                Hubert Zając
-              </span>
-              <span className="mt-1 block text-sm font-medium text-violet-800">
-                Klasa: 2Te
-              </span>
-            </span>
-            <FiArrowRight
-              aria-hidden="true"
-              className="ml-auto shrink-0 transition group-hover:translate-x-1"
-            />
-          </a>
+            name="Hubert Zając"
+            description="Klasa: 2 TE"
+            image="https://avatars.githubusercontent.com/u/340163436?v=4"
+          />
           {/* Dodaj kolejne karty uczniów powyżej. */}
         </div>
       </section>
 
       <ChallengeInstructions />
+      <ChallengeTwoInstructions />
+      <ChallengeThreePlaceholder />
       <GitAccountSetup />
 
       <footer className="pb-8 text-center text-sm text-slate-500">

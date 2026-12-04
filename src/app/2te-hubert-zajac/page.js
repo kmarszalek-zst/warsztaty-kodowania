@@ -15,8 +15,10 @@ export default function StudentTemplatePage() {
         <div className="bg-violet-700 p-8 text-white sm:p-10">
           <div className="flex flex-col gap-6 sm:flex-row sm:items-center">
             <div>
-              <span className="text-xs font-medium"><img src="https://github.com/zajachubertte.png" width={128} height={128} className="h-28 w-28 rounded-3xl border-4 border-white/20 object-cover sm:h-32 sm:w-32"
-              priority></img></span>
+              <span className="text-xs font-medium">
+                <img src="https://github.com/zajachubertte.png" width={128} height={128} className="h-28 w-28 rounded-3xl border-4 border-white/20 object-cover sm:h-32 sm:w-32"
+                priority /> 
+                </span>
             </div>
             <div>
               <h1 className="text-3xl font-black tracking-tight sm:text-4xl">
