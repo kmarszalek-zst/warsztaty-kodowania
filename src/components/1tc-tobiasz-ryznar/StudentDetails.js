@@ -1,4 +1,4 @@
-import { FiArrowUpRight } from "react-icons/fi";
+import { FiArrowUpRight, FiCode, FiMusic } from "react-icons/fi";
 
 export default function StudentDetails() {
   return (
