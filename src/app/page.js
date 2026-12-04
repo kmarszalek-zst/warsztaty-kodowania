@@ -50,7 +50,7 @@ export default function Home() {
             href="/1tc-tobiasz-ryznar"
             name="Tobiasz Ryznar"
             description="Klasa: 1 TC"
-            image="https://avatars.githubusercontent.com/u/340120984?s=400&u=39c8ec70ddbf3576ab6828ad842ae2c0f20db1c0&v=4"
+            image="https://avatars.githubusercontent.com/u/340120984?s=400&u=39c8ec70ddbf3576ab6  828ad842ae2c0f20db1c0&v=4"
           />
           {/* Dodaj kolejne karty uczniów 1 TC powyżej. */}
         </div>
