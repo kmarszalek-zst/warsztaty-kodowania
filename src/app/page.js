@@ -1,4 +1,6 @@
+
 import Image from "next/image";
+import { FiArrowRight, FiUserPlus } from "react-icons/fi";
 import ChallengeInstructions from "../components/general/ChallengeInstructions";
 import ChallengeThreePlaceholder from "../components/general/ChallengeThreePlaceholder";
 import ChallengeTwoInstructions from "../components/general/ChallengeTwoInstructions";
@@ -42,18 +44,37 @@ export default function Home() {
           />
         </div>
 
+
           {/* Uczniowie: skopiuj kartę i uzupełnij własne dane oraz adres strony. */}
           
-          {/* Dodaj kolejne karty uczniów powyżej. */}
         <h3 className="mt-10 text-xl font-black tracking-tight">Klasa 1 TC</h3>
         <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {/* Uczniowie 1 TC: skopiuj kartę i uzupełnij własne dane oraz adres strony. */}
+
           <ProfileCard
             href="/1tc-filip-pisz"
             name="Filip Pisz"
             description="Klasa: 1 TC"
             image="https://avatars.githubusercontent.com/u/340131343?s=400&u=0626f0cd5dac334c18bd72ed011972b8ce3cff9a&v=4"
             variant="Student"
+          />
+            <ProfileCard
+            href="/1tc-wiktor-brzezowski"
+            name="Wiktor Brzeżowski"
+            description="Klasa: 1 TC"
+            image="https://avatars.githubusercontent.com/u/340120448?v=4"
+          />
+           <ProfileCard
+            href="/1tc-alan-lacki"
+            name="Alan Łącki"
+            description="Klasa: 1 TC"
+            image="https://avatars.githubusercontent.com/u/78901316?v=4"
+          />
+          <ProfileCard
+            href="/1tc-antoni-tobiasz"
+            name="Antoni Tobiasz"
+            description="Klasa: 1 TC"
+            image="https://avatars.githubusercontent.com/u/340120866?v=4&size=64"
           />
             
           
@@ -64,11 +85,18 @@ export default function Home() {
         <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {/* Uczniowie 2 TE: skopiuj kartę i uzupełnij własne dane oraz adres strony. */}
           <ProfileCard
-            href="/klasa-imie-nazwisko"
-            name="Twoje imię i nazwisko"
+            href="/2te-kacper-stasiowski"
+            name="Kacper Stasiowski"
             description="Klasa: 2 TE"
+              image="https://avatars.githubusercontent.com/u/343085314?v=4"
           />
-          {/* Dodaj kolejne karty uczniów 2 TE powyżej. */}
+          <ProfileCard
+            href="/2te-radek-wnek"
+            name="Radek Wnęk"
+            description="Klasa: 2 TE"
+            image="https://avatars.githubusercontent.com/u/356226833?v=4&size=64"
+          />
+          {/* Dodaj kolejne karty uczniów powyżej. */}
         </div>
       </section>
 
