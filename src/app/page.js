@@ -1,3 +1,5 @@
+
+import Image from "next/image";
 import { FiArrowRight, FiUserPlus } from "react-icons/fi";
 import ChallengeInstructions from "../components/general/ChallengeInstructions";
 import ChallengeThreePlaceholder from "../components/general/ChallengeThreePlaceholder";
@@ -7,6 +9,7 @@ import HomeHeader from "../components/general/HomeHeader";
 import HomeIntro from "../components/general/HomeIntro";
 import ProfileCard from "../components/general/ProfileCard";
 import WorkshopSteps from "../components/general/WorkshopSteps";
+
 export default function Home() {
   return (
     <main className="min-h-screen overflow-hidden bg-stone-50 text-slate-900">
@@ -41,12 +44,9 @@ export default function Home() {
         </div>
           {/* Uczniowie: skopiuj kartę i uzupełnij własne dane oraz adres strony. */}
           
-          {/* Dodaj kolejne karty uczniów powyżej. */}
-        
         <h3 className="mt-10 text-xl font-black tracking-tight">Klasa 1 TC</h3>
         <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {/* Uczniowie 1 TC: skopiuj kartę i uzupełnij własne dane oraz adres strony. */}
-
           <ProfileCard
             href="/1tc-wiktor-brzezowski"
             name="Wiktor Brzeżowski"
@@ -71,6 +71,13 @@ export default function Home() {
             description="1TC"
             image="https://avatars.githubusercontent.com/u/343521935?s=400&u=01b0f174284a37e3d9fc966581f6646778d02c6b&v=4"
             variant="1TC"
+          />
+          <ProfileCard
+            href="/1tc-filip-pisz"
+            name="Filip Pisz"
+            description="Klasa: 1 TC"
+            image="https://avatars.githubusercontent.com/u/340131343?s=400&u=0626f0cd5dac334c18bd72ed011972b8ce3cff9a&v=4"
+            variant="Student"
           />
           <ProfileCard
             href="/1tc-antoni-tobiasz"
