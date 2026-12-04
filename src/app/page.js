@@ -107,6 +107,12 @@ export default function Home() {
             description="Klasa: 2 TE"
             image="https://avatars.githubusercontent.com/u/356226833?v=4&size=64"
           />
+          <ProfileCard
+            href="/2te-hubert-zajac"
+            name="Hubert Zając"
+            description="Klasa: 2 TE"
+            image="https://avatars.githubusercontent.com/u/340163436?v=4"
+          />
           {/* Dodaj kolejne karty uczniów powyżej. */}
         </div>
       </section>
