@@ -7,7 +7,6 @@ import HomeHeader from "../components/general/HomeHeader";
 import HomeIntro from "../components/general/HomeIntro";
 import ProfileCard from "../components/general/ProfileCard";
 import WorkshopSteps from "../components/general/WorkshopSteps";
-
 export default function Home() {
   return (
     <main className="min-h-screen overflow-hidden bg-stone-50 text-slate-900">
@@ -40,6 +39,9 @@ export default function Home() {
             variant="teacher"
           />
         </div>
+          {/* Uczniowie: skopiuj kartę i uzupełnij własne dane oraz adres strony. */}
+          
+          {/* Dodaj kolejne karty uczniów powyżej. */}
         
         <h3 className="mt-10 text-xl font-black tracking-tight">Klasa 1 TC</h3>
         <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -56,6 +58,13 @@ export default function Home() {
             name="Alan Łącki"
             description="Klasa: 1 TC"
             image="https://avatars.githubusercontent.com/u/78901316?v=4"
+          />
+          <ProfileCard
+            href="/1tc-andriej-kuzmenka"
+            name="Andriej Kuzmenka"
+            description="1TC"
+            image="https://avatars.githubusercontent.com/u/343521935?s=400&u=01b0f174284a37e3d9fc966581f6646778d02c6b&v=4"
+            variant="1TC"
           />
           <ProfileCard
             href="/1tc-antoni-tobiasz"
