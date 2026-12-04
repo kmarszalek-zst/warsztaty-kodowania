@@ -13,10 +13,10 @@ export default function StudentTemplatePage() {
   return (
     <ProfileLayout>
       <article className="mt-8 overflow-hidden rounded-3xl border border-blue-1000 bg-white shadow-lg">
-        <div className="bg-violet-700 p-8 text-white sm:p-10">
+        <div className="bg-gradient-to-r from-neutral-950 via-emerald-900 to-lime-400 p-8 text-white sm:p-10">
           <div className="flex flex-col gap-6 sm:flex-row sm:items-center">
            <Image
-                         src="https://avatars.githubusercontent.com/u/343521935?s=400&u=01b0f174284a37e3d9fc966581f6646778d02c6b&v=4"
+                         src="https://avatars.githubusercontent.com/u/343521935?s=400&u=6e0f5f1f525f8de69898eb8659ff4fc62fda60ee&v=4"
                          alt="Zdjęcie profilowe An"
                          width={128}
                          height={128}
