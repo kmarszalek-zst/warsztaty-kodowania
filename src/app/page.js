@@ -9,7 +9,7 @@ import HomeHeader from "../components/general/HomeHeader";
 import HomeIntro from "../components/general/HomeIntro";
 import ProfileCard from "../components/general/ProfileCard";
 import WorkshopSteps from "../components/general/WorkshopSteps";
-import { FiArrowRight } from "react-icons/fi";
+
 
 export default function Home() {
   return (
