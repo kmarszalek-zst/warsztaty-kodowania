@@ -70,6 +70,13 @@ export default function Home() {
             image="https://avatars.githubusercontent.com/u/343521935?s=400&u=01b0f174284a37e3d9fc966581f6646778d02c6b&v=4"
             variant="1TC"
           />
+                   <ProfileCard
+            href="/1tc-alex-mroczka"
+            name="Alex Mroczka"
+            description="Klasa: 1 TC"
+            image="https://avatars.githubusercontent.com/u/340124808?v=4"
+            variant="Student"
+          />
           <ProfileCard
             href="/1tc-filip-pisz"
             name="Filip Pisz"
