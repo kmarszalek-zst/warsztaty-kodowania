@@ -1,40 +1,27 @@
-import ProfileLayout from "../../components/general/ProfileLayout";
-import StudentDetails from "../../components/1tc-szymon-dziadosz/StudentDetails";
-import Image from "next/image";
+import { FiArrowUpRight } from "react-icons/fi";
 
-export const metadata = {
-  title: "Wizytówka ucznia — Twoje imię i nazwisko — ZST Koduj",
-  description:
-    "Wizytówka ucznia Twoje imię i nazwisko z klasy Twoja klasa w warsztatach ZST Koduj.",
-};
-
-export default function StudentTemplatePage() {
+export default function StudentDetails() {
   return (
-    <ProfileLayout>
-      <article className="mt-8 overflow-hidden rounded-3xl border border-violet-200 bg-white shadow-lg">
-        <div className="bg-violet-700 p-8 text-white sm:p-10">
-          <div className="flex flex-col gap-6 sm:flex-row sm:items-center">
-          <Image
-            src="https://avatars.githubusercontent.com/u/340124435?s=400&u=1d5e08fd2292db0e404aba352d236e366f5547ee&v=4"
-            alt="Zdjęcie profilowe Szymon Dziadosz"
-            width={144}
-            height={144}
-            sizes="(max-width: 640px) 112px, 144px"
-            className="h-28 w-28 rounded-2xl border-2 border-white object-cover shadow-sm outline outline-1 outline-slate-200 sm:h-36 sm:w-36"
-            priority
-          />
-            </div>
-            <div>
-              <h1 className="text-3xl font-black tracking-tight sm:text-4xl">
-                Szymon Dziadosz
-              </h1>
-              <p className="mt-2 font-medium text-violet-100">
-                Klasa: [1TC]
-              </p>
-            </div>
-          </div>
-        <StudentDetails />
-      </article>
-    </ProfileLayout>
+     <section className="border-t border-slate-200 px-7 py-7 sm:px-10 sm:py-8">
+      <p className="text-xs font-bold uppercase tracking-[0.16em] text-emerald-800">
+        Kilka słów o mnie
+      </p>
+      <h2 className="mt-2 text-xl font-semibold tracking-tight text-slate-950">
+        Lubię tworzyć i poznawać nowe rzeczy.
+      </h2>
+      <p className="mt-3 max-w-3xl text-sm leading-7 text-slate-600 sm:text-base">
+        Interesuję się programowaniem i technologiami informatycznymi. Lubię tworzyć
+        projekty związane z kodowaniem i rozwijać swoje umiejętności. Chcę zdobywać
+        wiedzę, która pomoże mi realizować ciekawe pomysły.
+      </p>
+      <a
+        href="https://github.com/JacekBogacz"
+        target="_blank"
+        rel="noreferrer"
+        className="mt-6 inline-flex min-h-11 items-center gap-2 rounded-xl bg-emerald-800 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-emerald-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700"
+      >
+        Mój profil GitHub <FiArrowUpRight aria-hidden="true" />
+      </a>
+    </section>
   );
 }

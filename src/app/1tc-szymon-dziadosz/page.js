@@ -8,14 +8,14 @@ export const metadata = {
     "Wizytówka ucznia Szymon Dziadosz z klasy 1TC w warsztatach ZST Koduj.",
 };
 
-export default function StudentTemplatePage() {
+export default function SzymonDziadoszTemplatePage() {
   return (
     <ProfileLayout>
       <article className="mt-8 overflow-hidden rounded-3xl border border-violet-200 bg-white shadow-lg">
         <div className="bg-violet-700 p-8 text-white sm:p-10">
           <div className="flex flex-col gap-6 sm:flex-row sm:items-center">
           <Image
-            src="https://avatars.githubusercontent.com/u/340124435?s=400&u=1d5e08fd2292db0e404aba352d236e366f5547ee&v=4"
+            src="https://avatars.githubusercontent.com/u/340124435?v=4"
             alt="Zdjęcie profilowe Szymon Dziadosz"
             width={144}
             height={144}
