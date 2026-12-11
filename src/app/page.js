@@ -6,6 +6,8 @@ import HomeHeader from "../components/general/HomeHeader";
 import HomeIntro from "../components/general/HomeIntro";
 import ProfileCard from "../components/general/ProfileCard";
 import WorkshopSteps from "../components/general/WorkshopSteps";
+import Image from "next/image";
+import { FiArrowRight } from "react-icons/fi";
 
 
 export default function Home() {
@@ -40,8 +42,11 @@ export default function Home() {
             variant="teacher"
           />
         </div>
+          {/* Uczniowie: skopiuj kartę i uzupełnij własne dane oraz adres strony. */}
           
+          {/* Dodaj kolejne karty uczniów powyżej. */}
         <h3 className="mt-10 text-xl font-black tracking-tight">Klasa 1 TC</h3>
+
         <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {/* Uczniowie 1 TC: skopiuj kartę i uzupełnij własne dane oraz adres strony. */}
           
@@ -50,6 +55,13 @@ export default function Home() {
             name="Wiktor Brzeżowski"
             description="Klasa: 1 TC"
             image="https://avatars.githubusercontent.com/u/340120448?v=4"
+          />
+          <ProfileCard
+            href="/1tc-antoni-byczek"
+            name="Antoni Byczek"
+            description="Klasa: 1Tc"
+            image="https://avatars.githubusercontent.com/u/259967531?v=4"
+            variant="uczeń"
           />
            <ProfileCard
             href="/1tc-maciej-jarosz"
@@ -96,9 +108,7 @@ export default function Home() {
             description="Klasa: 1 TC"
             image="https://avatars.githubusercontent.com/u/340120866?v=4&size=64"
           />
-          {/* Dodaj kolejne karty uczniów 1 TC powyżej. */}
         </div>
-
         <h3 className="mt-10 text-xl font-black tracking-tight">Klasa 2 TE</h3>
         <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {/* Uczniowie 2 TE: skopiuj kartę i uzupełnij własne dane oraz adres strony. */}
