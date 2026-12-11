@@ -6,9 +6,6 @@ import HomeHeader from "../components/general/HomeHeader";
 import HomeIntro from "../components/general/HomeIntro";
 import ProfileCard from "../components/general/ProfileCard";
 import WorkshopSteps from "../components/general/WorkshopSteps";
-import Image from "next/image";
-import { FiArrowRight } from "react-icons/fi";
-
 
 export default function Home() {
   return (
@@ -42,6 +39,7 @@ export default function Home() {
             variant="teacher"
           />
         </div>
+
           {/* Uczniowie: skopiuj kartę i uzupełnij własne dane oraz adres strony. */}
           
           {/* Dodaj kolejne karty uczniów powyżej. */}
@@ -82,7 +80,13 @@ export default function Home() {
             image="https://avatars.githubusercontent.com/u/343521935?s=400&u=01b0f174284a37e3d9fc966581f6646778d02c6b&v=4"
             variant="1TC"
           />
-                   <ProfileCard
+          <ProfileCard
+            image="https://avatars.githubusercontent.com/u/340120171?v=4"
+            href="1tc-jakub-marynowski"
+            name="Jakub Marynowski"
+            description="Klasa: 1 TC"
+          />
+          <ProfileCard
             href="/1tc-alex-mroczka"
             name="Alex Mroczka"
             description="Klasa: 1 TC"
