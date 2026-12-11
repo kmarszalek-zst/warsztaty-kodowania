@@ -9,6 +9,7 @@ import WorkshopSteps from "../components/general/WorkshopSteps";
 import Image from "next/image";
 import { FiArrowRight } from "react-icons/fi";
 
+
 export default function Home() {
   return (
     <main className="min-h-screen overflow-hidden bg-stone-50 text-slate-900">
@@ -45,7 +46,16 @@ export default function Home() {
           
           {/* Dodaj kolejne karty uczniów powyżej. */}
         <h3 className="mt-10 text-xl font-black tracking-tight">Klasa 1 TC</h3>
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+
+        <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {/* Uczniowie 1 TC: skopiuj kartę i uzupełnij własne dane oraz adres strony. */}
+          
+          <ProfileCard
+            href="/1tc-wiktor-brzezowski"
+            name="Wiktor Brzeżowski"
+            description="Klasa: 1 TC"
+            image="https://avatars.githubusercontent.com/u/340120448?v=4"
+          />
           <ProfileCard
             href="/1tc-antoni-byczek"
             name="Antoni Byczek"
@@ -53,15 +63,74 @@ export default function Home() {
             image="https://avatars.githubusercontent.com/u/259967531?v=4"
             variant="uczeń"
           />
+           <ProfileCard
+            href="/1tc-maciej-jarosz"
+            name="Maciej Jarosz"
+            description="Klasa: 1 TC"
+            image="https://avatars.githubusercontent.com/u/340122521?v=4"
+          />
+           <ProfileCard
+            href="/1tc-alan-lacki"
+            name="Alan Łącki"
+            description="Klasa: 1 TC"
+            image="https://avatars.githubusercontent.com/u/78901316?v=4"
+          />
+          <ProfileCard
+            href="/1tc-andriej-kuzmenka"
+            name="Andriej Kuzmenka"
+            description="1TC"
+            image="https://avatars.githubusercontent.com/u/343521935?s=400&u=01b0f174284a37e3d9fc966581f6646778d02c6b&v=4"
+            variant="1TC"
+          />
+                   <ProfileCard
+            href="/1tc-alex-mroczka"
+            name="Alex Mroczka"
+            description="Klasa: 1 TC"
+            image="https://avatars.githubusercontent.com/u/340124808?v=4"
+            variant="Student"
+          />
+          <ProfileCard
+            href="/1tc-filip-pisz"
+            name="Filip Pisz"
+            description="Klasa: 1 TC"
+            image="https://avatars.githubusercontent.com/u/340131343?s=400&u=0626f0cd5dac334c18bd72ed011972b8ce3cff9a&v=4"
+            variant="Student"
+          />
+          <ProfileCard
+            href="/1tc-tobiasz-ryznar"
+            name="Tobiasz Ryznar"
+            description="Klasa: 1 TC"
+            image="https://avatars.githubusercontent.com/u/340120984?s=400&u=39c8ec70ddbf3576ab6  828ad842ae2c0f20db1c0&v=4"
+          />
+          <ProfileCard
+            href="/1tc-antoni-tobiasz"
+            name="Antoni Tobiasz"
+            description="Klasa: 1 TC"
+            image="https://avatars.githubusercontent.com/u/340120866?v=4&size=64"
+          />
         </div>
         <h3 className="mt-10 text-xl font-black tracking-tight">Klasa 2 TE</h3>
         <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {/* Uczniowie 2 TE: skopiuj kartę i uzupełnij własne dane oraz adres strony. */}
           <ProfileCard
-            href="/klasa-imie-nazwisko"
-            name="Twoje imię i nazwisko"
+            href="/2te-kacper-stasiowski"
+            name="Kacper Stasiowski"
             description="Klasa: 2 TE"
+              image="https://avatars.githubusercontent.com/u/343085314?v=4"
           />
+          <ProfileCard
+            href="/2te-radek-wnek"
+            name="Radek Wnęk"
+            description="Klasa: 2 TE"
+            image="https://avatars.githubusercontent.com/u/356226833?v=4&size=64"
+          />
+          <ProfileCard
+            href="/2te-hubert-zajac"
+            name="Hubert Zając"
+            description="Klasa: 2 TE"
+            image="https://avatars.githubusercontent.com/u/340163436?v=4"
+          />
+          {/* Dodaj kolejne karty uczniów powyżej. */}
         </div>
       </section>
 
