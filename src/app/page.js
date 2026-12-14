@@ -63,6 +63,13 @@ export default function Home() {
             image="https://avatars.githubusercontent.com/u/259967531?v=4"
             variant="uczeń"
           />
+          <ProfileCard
+            href="/1tc-szymon-dziadosz"
+            name="Szymon Dziadosz"
+            description="Klasa: 1Tc"
+            image="https://avatars.githubusercontent.com/u/340124435?v=4"
+            variant="uczeń"
+          />
            <ProfileCard
             href="/1tc-maciej-jarosz"
             name="Maciej Jarosz"
