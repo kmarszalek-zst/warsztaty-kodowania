@@ -7,12 +7,11 @@ export default function StudentDetails() {
         Kilka słów o mnie
       </p>
       <h2 className="mt-2 text-xl font-semibold tracking-tight text-slate-950">
-        Lubię tworzyć i poznawać nowe rzeczy.
+        Tak
       </h2>
       <p className="mt-3 max-w-3xl text-sm leading-7 text-slate-600 sm:text-base">
-        Interesuję się programowaniem i technologiami informatycznymi. Lubię tworzyć
-        projekty związane z kodowaniem i rozwijać swoje umiejętności. Chcę zdobywać
-        wiedzę, która pomoże mi realizować ciekawe pomysły.
+        aczkolwiek nie
+      
       </p>
       <a
         href="https://github.com/JacekBogacz"
