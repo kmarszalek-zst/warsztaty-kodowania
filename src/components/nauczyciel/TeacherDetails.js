@@ -18,7 +18,7 @@ export default function TeacherDetails() {
           </p>
           <p className="mt-5 inline-flex items-center gap-2 text-sm font-medium text-slate-600">
             <FiMapPin aria-hidden="true" /> Jasło
-          </p>
+          </p>      
         </section>
         <aside className="rounded-2xl bg-lime-100 p-4">
           <h2 className="text-sm font-bold uppercase tracking-wider text-lime-800">
@@ -43,7 +43,7 @@ export default function TeacherDetails() {
         href="https://github.com/ja-klaudiusz"
         target="_blank"
         rel="noreferrer"
-        className="mt-7 inline-flex items-center gap-2 rounded-2xl bg-slate-900 px-5 py-3.5 font-bold text-white transition hover:bg-slate-700"
+        className="mt-7 inline-flex items-center gap-2 rounded-2xl bg-[#6b7280] px-5 py-3.5 font-bold text-white transition hover:bg-[#6b7280]-700"
       >
         Zobacz profil na GitHubie <FiArrowUpRight aria-hidden="true" />
       </a>
