@@ -51,6 +51,12 @@ export default function Home() {
           {/* Uczniowie 1 TC: skopiuj kartę i uzupełnij własne dane oraz adres strony. */}
           
           <ProfileCard
+            href="/1tc-jacek-bogacz"
+            name="Jacek Bogacz"
+            description="Klasa: 1 TC"
+            image="https://avatars.githubusercontent.com/u/344002923?v=4"
+          />
+          <ProfileCard
             href="/1tc-wiktor-brzezowski"
             name="Wiktor Brzeżowski"
             description="Klasa: 1 TC"
