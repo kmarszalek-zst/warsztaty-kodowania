@@ -1,4 +1,5 @@
 import { FiArrowUpRight } from "react-icons/fi";
+import Link from "next/link";
 
 const interests = ["Programowanie", "Informatyka", "Muzyka"];
 
@@ -32,14 +33,22 @@ export default function StudentDetails() {
         </aside>
       </div>
 
-      <a
-        href="https://github.com/marynowskijakub"
-        target="_blank"
-        rel="noreferrer"
-        className="mt-6 inline-flex items-center gap-2 rounded-xl bg-[#6b7280] px-5 py-3 font-bold text-white transition hover:bg-[#6b7280]-700"
-      >
-        Mój profil GitHub <FiArrowUpRight aria-hidden="true" />
-      </a>
+      <div className="mt-6 flex flex-wrap gap-4">
+        <a
+          href="https://github.com/marynowskijakub"
+          target="_blank"
+          rel="noreferrer"
+          className="inline-flex items-center gap-1 rounded-xl bg-[#6b7280] px-5 py-3 font-bold text-white transition hover:bg-gray-600"
+        >
+          Mój profil GitHub <FiArrowUpRight aria-hidden="true" />
+        </a>
+        <Link
+          href="/nauczyciel"
+          className="inline-flex items-center gap-1 rounded-xl bg-[#6b7280] px-5 py-3 font-bold text-white transition hover:bg-gray-600"
+        >
+          Mój nauczyciel informatyki
+        </Link>
+      </div>
     </div>
   );
 }
