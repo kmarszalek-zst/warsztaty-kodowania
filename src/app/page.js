@@ -1,3 +1,5 @@
+import Image from "next/image";
+import { FiArrowRight } from "react-icons/fi";
 import ChallengeInstructions from "../components/general/ChallengeInstructions";
 import ChallengeThreePlaceholder from "../components/general/ChallengeThreePlaceholder";
 import ChallengeTwoInstructions from "../components/general/ChallengeTwoInstructions";
@@ -6,9 +8,6 @@ import HomeHeader from "../components/general/HomeHeader";
 import HomeIntro from "../components/general/HomeIntro";
 import ProfileCard from "../components/general/ProfileCard";
 import WorkshopSteps from "../components/general/WorkshopSteps";
-import Image from "next/image";
-import { FiArrowRight } from "react-icons/fi";
-
 
 export default function Home() {
   return (
@@ -41,8 +40,9 @@ export default function Home() {
             image="https://avatars.githubusercontent.com/u/57961329?v=4"
             variant="teacher"
           />
-        </div>
+
           {/* Uczniowie: skopiuj kartę i uzupełnij własne dane oraz adres strony. */}
+          </div>
           
           {/* Dodaj kolejne karty uczniów powyżej. */}
         <h3 className="mt-10 text-xl font-black tracking-tight">Klasa 1 TC</h3>
@@ -50,6 +50,12 @@ export default function Home() {
         <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {/* Uczniowie 1 TC: skopiuj kartę i uzupełnij własne dane oraz adres strony. */}
           
+          <ProfileCard
+            href="/1tc-jacek-bogacz"
+            name="Jacek Bogacz"
+            description="Klasa: 1 TC"
+            image="https://avatars.githubusercontent.com/u/344002923?v=4"
+          />
           <ProfileCard
             href="/1tc-wiktor-brzezowski"
             name="Wiktor Brzeżowski"
@@ -61,6 +67,13 @@ export default function Home() {
             name="Antoni Byczek"
             description="Klasa: 1Tc"
             image="https://avatars.githubusercontent.com/u/259967531?v=4"
+            variant="uczeń"
+          />
+          <ProfileCard
+            href="/1tc-szymon-dziadosz"
+            name="Szymon Dziadosz"
+            description="Klasa: 1Tc"
+            image="https://avatars.githubusercontent.com/u/340124435?v=4"
             variant="uczeń"
           />
            <ProfileCard
@@ -82,7 +95,13 @@ export default function Home() {
             image="https://avatars.githubusercontent.com/u/343521935?s=400&u=01b0f174284a37e3d9fc966581f6646778d02c6b&v=4"
             variant="1TC"
           />
-                   <ProfileCard
+          <ProfileCard
+            image="https://avatars.githubusercontent.com/u/340120171?v=4"
+            href="1tc-jakub-marynowski"
+            name="Jakub Marynowski"
+            description="Klasa: 1 TC"
+          />
+          <ProfileCard
             href="/1tc-alex-mroczka"
             name="Alex Mroczka"
             description="Klasa: 1 TC"
@@ -112,12 +131,20 @@ export default function Home() {
         <h3 className="mt-10 text-xl font-black tracking-tight">Klasa 2 TE</h3>
         <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {/* Uczniowie 2 TE: skopiuj kartę i uzupełnij własne dane oraz adres strony. */}
+         
+          <ProfileCard
+            href="/2te-aleks-kirilov"
+            name="Aleks Kirilov"
+            description="Klasa: 2 TE"
+              image="/images.jpg"
+          />
           <ProfileCard
             href="/2te-kacper-stasiowski"
             name="Kacper Stasiowski"
             description="Klasa: 2 TE"
               image="https://avatars.githubusercontent.com/u/343085314?v=4"
           />
+          
           <ProfileCard
             href="/2te-radek-wnek"
             name="Radek Wnęk"
