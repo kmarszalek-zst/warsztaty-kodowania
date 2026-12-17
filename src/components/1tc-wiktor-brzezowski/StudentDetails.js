@@ -22,7 +22,7 @@ export default function StudentDetails() {
         
           <Link
             href="/nauczyciel"
-            className="rounded-xl border px-5 py-3 font-bold"
+            className="rounded-xl border px-5 py-3 font-bold bg-slate-900 text-white transition hover:bg-slate-700"
           >
             Mój nauczyciel informatyki
           </Link>
