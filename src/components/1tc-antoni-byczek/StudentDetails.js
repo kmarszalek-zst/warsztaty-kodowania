@@ -1,5 +1,6 @@
 "use client";
 import { FiArrowUpRight } from "react-icons/fi";
+import Link from "next/link";
 
 const playHoverSound = () => {
   const audio = new Audio("/sounds/hover.mp3");
@@ -108,6 +109,16 @@ export default function StudentDetails() {
         className="mt-6 inline-flex items-center gap-2 rounded-xl bg-slate-900 px-5 py-3 font-bold text-white transition hover:bg-slate-700"
       >
       Mój profil Hack Time <FiArrowUpRight aria-hidden="true" />
+      </a>
+      ㅤ
+      <a href="/nauczyciel"
+        onMouseEnter={playHoverSound}
+        onClick={playHoverSound}
+        target="_blank" 
+        rel="noreferrer"
+        className="mt-6 inline-flex items-center gap-2 rounded-xl bg-slate-900 px-5 py-3 font-bold text-white transition hover:bg-red-700 hover:scale-105"
+      >
+      Nasz nauczyciel! <FiArrowUpRight aria-hidden="true" />
       </a>
     </div>
   );
