@@ -1,4 +1,5 @@
 import { FiArrowUpRight, FiCode, FiMusic } from "react-icons/fi";
+import Link from "next/link";
 
 export default function StudentDetails() {
   return (
@@ -17,6 +18,16 @@ export default function StudentDetails() {
       >
         Mój profil GitHub <FiArrowUpRight aria-hidden="true" />
       </a>
+      <Link
+        href="/nauczyciel"
+        
+        target="_blank"
+        rel="noreferrer"
+        className="mt-6 inline-flex items-center gap-2 rounded-xl bg-slate-900 px-5 py-3 font-bold text-white transition hover:bg-slate-700"
+      
+      >
+        Mój nauczyciel informatyki
+      </Link>
     </div>
   );
 }
