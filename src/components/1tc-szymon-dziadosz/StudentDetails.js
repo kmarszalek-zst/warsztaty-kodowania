@@ -1,4 +1,5 @@
 import { FiArrowUpRight } from "react-icons/fi";
+import Link from "next/link";
 
 export default function StudentDetails() {
   return (
@@ -7,12 +8,11 @@ export default function StudentDetails() {
         Kilka słów o mnie
       </p>
       <h2 className="mt-2 text-xl font-semibold tracking-tight text-slate-950">
-        Lubię tworzyć i poznawać nowe rzeczy.
+        Tak
       </h2>
       <p className="mt-3 max-w-3xl text-sm leading-7 text-slate-600 sm:text-base">
-        Interesuję się programowaniem i technologiami informatycznymi. Lubię tworzyć
-        projekty związane z kodowaniem i rozwijać swoje umiejętności. Chcę zdobywać
-        wiedzę, która pomoże mi realizować ciekawe pomysły.
+        aczkolwiek nie
+      
       </p>
       <a
         href="https://github.com/JacekBogacz"
@@ -22,6 +22,13 @@ export default function StudentDetails() {
       >
         Mój profil GitHub <FiArrowUpRight aria-hidden="true" />
       </a>
+      <Link
+      href="nauczyciel"
+      className="rounded-x1 border px-5 py-3 font-bold text-emerald-800 transition-colors hover:bg-emerald-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700"
+      >
+        Mój profil nauczyciela <FiArrowUpRight aria-hidden="true" />
+      </Link>
+    
     </section>
   );
 }
