@@ -1,5 +1,5 @@
 import { FiArrowUpRight, FiMapPin } from "react-icons/fi";
-
+import Link from "next/link";
 export default function StudentDetails() {
   return (
     <div className="p-8 sm:p-10">
@@ -12,14 +12,23 @@ export default function StudentDetails() {
       <p className="mt-5 flex items-center gap-2 text-sm font-medium text-slate-600">
                   <FiMapPin aria-hidden="true" /> Brzostek
                 </p>
-      <a
-        href="https://github.com/jaroszmaciejtc-cyber"
-        target="_blank"
-        rel="noreferrer"
-        className="mt-6 inline-flex w-fit center gap-2 rounded-xl bg-slate-900 px-5 py-3 font-bold text-white transition hover:bg-slate-700"
-      >
-        Mój profil GitHub <FiArrowUpRight aria-hidden="true" />
-      </a>
+    <div className="mt-6 flex-row gap-4">
+        <a
+          href="https://github.com/jaroszmaciejtc-cyber"
+          target="_blank"
+          rel="noreferrer"
+          className="inline-flex items-center gap-2 rounded-xl bg-slate-900 px-5 py-3 font-bold text-white transition hover:bg-slate-700"
+        >
+          Mój profil GitHub <FiArrowUpRight aria-hidden="true" />
+          
+        </a>
+        <Link
+            href="/nauczyciel"
+            className="inline-flex items-center gap-2 rounded-xl bg-slate-900 px-5 py-3 font-bold text-white transition hover:bg-slate-700"
+        > 
+              Mój nauczyciel informatyki
+            </Link>
+    </div>
     </div>
   );
 }
