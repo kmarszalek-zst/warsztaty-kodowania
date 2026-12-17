@@ -18,15 +18,15 @@ export default function StudentDetails() {
         href="https://github.com/JacekBogacz"
         target="_blank"
         rel="noreferrer"
-        className="mt-6 inline-flex min-h-11 items-center gap-2 rounded-xl bg-emerald-800 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-emerald-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700"
+        className="mt-6 inline-flex min-h-11 items-center gap-2 rounded-xl bg-emerald-800 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-black-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline--black700"
       >
         Mój profil GitHub <FiArrowUpRight aria-hidden="true" />
       </a>
       <Link
       href="nauczyciel"
-      className="rounded-x1 border px-5 py-3 font-bold text-emerald-800 transition-colors hover:bg-emerald-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700"
+        className="mt-6 inline-flex min-h-11 items-center gap-2 rounded-xl bg-emerald-800 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-black-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-black-700 "
       >
-        Mój profil nauczyciela <FiArrowUpRight aria-hidden="true" />
+        Profil mojego nauczyciela <FiArrowUpRight aria-hidden="true" />
       </Link>
     
     </section>
