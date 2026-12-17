@@ -114,15 +114,14 @@ export default function StudentDetails() {
       Mój profil Hack Time <FiArrowUpRight aria-hidden="true" />
       </a>
       ㅤ
-      <a href="/nauczyciel"
+      <Link href ="/nauczyciel"
         onMouseEnter={playHoverSound}
         onClick={playHoverSound}
         target="_blank" 
         rel="noreferrer"
-        className="mt-6 inline-flex items-center gap-2 rounded-xl bg-slate-900 px-5 py-3 font-bold text-white transition hover:bg-red-800 hover:scale-105"
-      >
-      Nasz nauczyciel! <FiArrowUpRight aria-hidden="true" />
-      </a>
+        className="mt-6 inline-flex items-center gap-2 rounded-xl bg-slate-900 px-5 py-3 font-bold text-white transition hover:bg-red-800 hover:scale-105">
+          Nasz Nauczyciel! <FiArrowUpRight aria-hidden="true" />
+      </Link> 
     </div>
   );
 }
